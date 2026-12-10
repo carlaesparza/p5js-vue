@@ -3,12 +3,15 @@ import Dashboard from "../components/Dashboard.vue";
 import EjemploUno from "../components/EjemploUno.vue";
 import EjemploDos from "../components/EjemploDos.vue";
 import PlantillaBase from "../components/PlantillaBase.vue";
+import EjemploTres from "../components/EjemploTres.vue";
 
 export const links = [
     { name: "Plantilla base", to: "plantilla", component:PlantillaBase},
     { name: "Ejemplo 1", to: "ejemlo-1", component:EjemploUno},
     { name: "Ejemplo 2", to: "ejemlo-2", component:EjemploDos},
+    { name: "Ejemplo 3", to: "ejemlo-3", component:EjemploTres},
 ]
+
 
 export const router = createRouter({
     history: createWebHashHistory(import.meta.env.BASE_URL),
